@@ -2,4 +2,5 @@
 .kotlin/
 build/
 config/app.properties
+CODEX_POWERSHELL_INFORMATION.md
 CODEX_INFORMATION.md

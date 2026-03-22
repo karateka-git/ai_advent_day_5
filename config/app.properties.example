@@ -1,2 +1,2 @@
-AGENT_ID=your-agent-id
-USER_TOKEN=your-user-token
+MODELS=deepseek-ai/DeepSeek-R1-Distill-Qwen-1.5B,deepseek-ai/DeepSeek-R1-Distill-Qwen-7B,deepseek-ai/DeepSeek-R1
+HF_TOKEN=your-huggingface-token
